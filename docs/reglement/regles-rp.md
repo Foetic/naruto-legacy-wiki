@@ -90,7 +90,7 @@ Le RP ne doit pas être considéré comme une simple succession d'objectifs à a
 - **MassRP :** ignorer la présence de la population et de l'environnement.
 - **RushRP :** précipiter les scènes ou pratiquer le RP uniquement dans le but d'obtenir quelque chose, au détriment de la narration et des interactions.
 
-### 04 — Utilisation des Tupperbox
+## 04 — Utilisation des Tupperbox
 
 L'utilisation des Tupperbox est strictement réservée aux **animateurs** dans le cadre de leurs animations, ainsi qu'aux **joueurs possédant une invocation** pour représenter leur(s) invocation(s) en RP.
 
