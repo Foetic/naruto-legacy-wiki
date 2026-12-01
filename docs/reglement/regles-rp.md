@@ -25,52 +25,76 @@ Le métagaming consiste à utiliser des informations obtenues HRP par son person
 - Les secrets, identités, capacités ou projets d'un personnage doivent être découverts par des moyens RP.
 - Il est interdit d'utiliser les connaissances du joueur pour prendre des décisions que son personnage ne pourrait normalement pas prendre.
 
-## 03 — PowerRP et WinRP
+## 03 — PowerRP, WinRP, ForceRP, MassRP et RushRP
 
-Ces pratiques nuisent à l'équilibre du jeu et sont interdites.
+Ces pratiques nuisent à l'équilibre du jeu, à la cohérence du RP et à la liberté des joueurs. Elles sont interdites.
 
-**PowerRP :**
+**PowerRP — Exagérer les capacités de son personnage**
 
+Le PowerRP consiste à exagérer les capacités de son personnage ou à exploiter les mécaniques du jeu pour obtenir un avantage injustifié.
+
+Exemples :
 - Imposer des actions irréalisables ou exagérées à son personnage.
 - Exploiter les limites du système de jeu pour obtenir un avantage injustifié.
 - Enchaîner des actions sans laisser de possibilité de réaction à l'adversaire.
 
-**WinRP :**
+**WinRP — Chercher à garantir sa victoire**
 
+Le WinRP consiste à orienter une scène ou un affrontement de manière à garantir la victoire de son personnage, au détriment du jeu collectif.
+
+Exemples :
 - Déclarer automatiquement qu'une attaque touche sa cible sans lui laisser la possibilité de réagir.
 - Décider qu'une technique fonctionne systématiquement, quelles que soient les circonstances.
 - Rendre son personnage intouchable, invincible ou insensible aux conséquences.
 - Contrôler les blessures, déplacements ou réactions du personnage adverse.
 
-La puissance d'un personnage ne lui donne pas le droit d'ignorer les règles du jeu.
+**ForceRP — Imposer une action ou une réaction**
 
-## 4. ForceRP et MassRP
-
-**ForceRP — Imposer une action ou une scène**
-
-Le ForceRP consiste à imposer une action, une réaction ou une situation à un autre joueur sans lui laisser la possibilité de décider de la réaction de son personnage.
+Le ForceRP consiste à imposer une action, une réaction ou une situation à un autre personnage sans laisser à son joueur la possibilité de décider du comportement de celui-ci.
 
 Exemples :
 - Décider qu'un personnage est capturé sans lui laisser la possibilité de réagir.
 - Imposer une blessure, une humiliation ou une défaite à un autre personnage.
 - Forcer une interaction ou une relation entre deux personnages sans l'accord des joueurs concernés.
-- Décrire les conséquences d'une attaque comme certaines sans laisser de possibilité de défense.
+- Décrire les conséquences d'une attaque comme certaines sans laisser à l'adversaire la possibilité de se défendre.
 
-Chaque joueur doit conserver le contrôle de son personnage. Une scène doit être construite avec les autres participants, et non imposée unilatéralement.
+**MassRP — Ignorer la population et l'environnement**
 
-**MassRP — Prise en compte de la population et de l'environnement**
-
-Le MassRP consiste à prendre en compte la présence d'une population, de civils, de shinobis et de personnels dans les lieux où se déroule le RP, même lorsqu'ils ne sont pas incarnés par des joueurs.
+Le MassRP consiste à ne pas tenir compte de la présence des habitants, des civils, des shinobis et du personnel dans les lieux où se déroule le RP, même lorsqu'ils ne sont pas incarnés par des joueurs.
 
 Exemples :
-- Un village ninja ne se résume pas aux seuls personnages présents dans la scène : il possède une population, des gardes, des commerçants et des shinobis.
-- Une attaque dans un lieu public peut attirer l'attention des habitants ou des autorités.
-- Une intrusion dans un bâtiment important ne signifie pas que celui-ci est vide ou sans surveillance.
-- Un événement majeur ne peut pas se dérouler comme si personne n'était présent pour le voir ou en subir les conséquences.
+- Considérer qu'un village ninja est vide simplement parce qu'aucun autre joueur n'est présent dans la scène.
+- Ignorer la présence de gardes ou de shinobis dans un bâtiment important.
+- Ne pas prendre en compte les témoins potentiels d'une attaque dans un lieu public.
+- Faire abstraction des conséquences qu'un événement majeur pourrait avoir sur la population ou les autorités.
 
-Les joueurs doivent tenir compte de la logique de l'univers et de la présence de ces PNJ implicites. Il est interdit d'ignorer volontairement le MassRP pour faciliter une action ou éviter ses conséquences.
+Les joueurs doivent tenir compte de la logique de l'univers et de la présence de ces PNJ implicites.
 
-**À retenir :** le ForceRP empêche de jouer le personnage des autres à leur place, tandis que le MassRP empêche de considérer un lieu peuplé comme un espace vide simplement parce qu'aucun joueur n'y est présent.
+**RushRP — Précipiter ou instrumentaliser le RP**
+
+Le RushRP consiste à précipiter le déroulement des scènes ou à pratiquer le RP uniquement dans le but d'obtenir quelque chose, sans accorder d'importance au développement narratif et aux interactions entre les personnages.
+
+Exemples :
+- Enchaîner les actions et les événements sans laisser aux autres participants le temps de réagir.
+- Multiplier les scènes dans le seul but d'obtenir une technique, une promotion ou une récompense.
+- Réaliser des interactions expéditives uniquement pour justifier une progression de personnage.
+- Chercher à atteindre un objectif ou à obtenir un avantage en RP sans prendre le temps de développer une véritable scène narrative.
+- Participer à une scène uniquement pour valider une condition ou obtenir quelque chose, sans réelle volonté de faire vivre le RP.
+
+Le RP ne doit pas être considéré comme une simple succession d'objectifs à accomplir. La progression d'un personnage doit s'inscrire dans une narration cohérente et des interactions développées avec les autres participants.
+
+**À retenir :**
+- **PowerRP :** exagérer ou abuser des capacités de son personnage.
+- **WinRP :** chercher à garantir sa victoire au détriment du jeu collectif.
+- **ForceRP :** imposer les actions ou les réactions d'un autre personnage.
+- **MassRP :** ignorer la présence de la population et de l'environnement.
+- **RushRP :** précipiter les scènes ou pratiquer le RP uniquement dans le but d'obtenir quelque chose, au détriment de la narration et des interactions.
+
+### 04 — Utilisation des Tupperbox
+
+L'utilisation des Tupperbox est strictement réservée aux **animateurs** dans le cadre de leurs animations, ainsi qu'aux **joueurs possédant une invocation** pour représenter leur(s) invocation(s) en RP.
+
+Tout autre usage des Tupperbox est interdit. Les joueurs sont invités à utiliser leur compte habituel pour leurs interactions RP, sauf dans les cas expressément autorisés ci-dessus.
 
 ## 05 — Cohérence et réalisme narratif
 
